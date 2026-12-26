@@ -1,0 +1,14 @@
+{
+  "build": 190,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "size": 37513494
+    },
+    "Demarcation.pck": {
+      "sha256": "80cb20e0a7c8be1c838bcfd9b3b0125973908a6936dd6a9adcd00dfcdf00fa5e",
+      "size": 69172016
+    }
+  },
+  "notes": "Brezna laid out again, buses, car trunks, farms, hiding and chases, worlds and saves, a new camera, and everything anybody says written again."
+}
