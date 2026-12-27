@@ -1,0 +1,15 @@
+{
+  "at": "build-259",
+  "build": 259,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "size": 37513494
+    },
+    "Demarcation.pck": {
+      "sha256": "087f8da628cc34bd03f5ed34f794877efbbc223d35368c8e0f71dfb84e736c50",
+      "size": 118532616
+    }
+  },
+  "notes": "Road signs on every road in Dravina, guns with a maker, a model and a caliber, a cleaner screen, news one at a time, and enemies who know what a scope is for."
+}
