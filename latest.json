@@ -1,0 +1,15 @@
+{
+  "at": "build-242",
+  "build": 242,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "size": 37513494
+    },
+    "Demarcation.pck": {
+      "sha256": "78c60178776a18eb12943921d7da1a2b59651a6af85adf4c47ca44b5857e6d0c",
+      "size": 99603276
+    }
+  },
+  "notes": "Lipa is there: a village over the hill from Karaula Nine, with a pond to fish in and a road on to the Flooded Wood. Seven Wells has its houses. No grass grows through the streets of Topolnik and Kamen Han, and fights on the bridge always end."
+}
