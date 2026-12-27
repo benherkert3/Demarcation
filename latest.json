@@ -1,0 +1,15 @@
+{
+  "at": "build-220",
+  "build": 220,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "size": 37513494
+    },
+    "Demarcation.pck": {
+      "sha256": "f35a6a53090af51783a5c4189dad649e6cce46be141de46eb6b213c22ca934c6",
+      "size": 85188988
+    }
+  },
+  "notes": "You start without a phone, texts are conversations, there are five phones, and footsteps, animals, rain and trains are real recordings."
+}
