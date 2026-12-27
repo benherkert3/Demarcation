@@ -1,0 +1,15 @@
+{
+  "at": "build-245",
+  "build": 245,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "size": 37513494
+    },
+    "Demarcation.pck": {
+      "sha256": "a55b355349cd6fb3e1a787fe2b19724aaab68ba819367bf0c457212a95a33f01",
+      "size": 108921164
+    }
+  },
+  "notes": "A GPS with a map of all of Dravina, a laptop you open on your knees, people who ring you, and the weather for the next three days."
+}
