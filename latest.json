@@ -1,0 +1,14 @@
+{
+  "build": 217,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "size": 37513494
+    },
+    "Demarcation.pck": {
+      "sha256": "b8af266520f629b50bb1164d8abbd492c673a32facd3b277b26522c2bea1a030",
+      "size": 71040148
+    }
+  },
+  "notes": "Phones work in any seat and dial what you type, trains run between Brezna and Topolnik, rides can be skipped, and Brezna's station has another side"
+}
