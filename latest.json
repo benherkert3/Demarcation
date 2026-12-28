@@ -1,0 +1,15 @@
+{
+  "at": "build-262",
+  "build": 262,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+      "size": 37513494
+    },
+    "Demarcation.pck": {
+      "sha256": "77c113e837658c1a1ee435e659c1a371f98bb4a00090683009afcc6d1e6d08ef",
+      "size": 135903076
+    }
+  },
+  "notes": "Rovina's first quarter stands, with more than seven hundred people who live in it, and nine small places between the towns."
+}
