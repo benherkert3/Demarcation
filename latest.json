@@ -1,0 +1,15 @@
+{
+  "at": "build-586",
+  "build": 586,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "c9d48979618778a8691700fec807b896c911bb08979a32d64aed38e68e3d16c4",
+      "size": 37501483
+    },
+    "Demarcation.pck": {
+      "sha256": "28aee159f82fea19acf7f3e78c51421fefb15789ba82f80d8d18e82b54e35a5f",
+      "size": 236684780
+    }
+  },
+  "notes": "Velin, the flooded city, opens for raids by boat. Uvala is on the coast, Zvonar has a station and Slanik its mine. New faces, clothes and movements, natural light at night, eighty people moved in, thirteen quests, and everything runs smoother."
+}
