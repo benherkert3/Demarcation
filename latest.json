@@ -1,0 +1,15 @@
+{
+  "at": "build-1187",
+  "build": 1187,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "a1ec8a88ae9acee94a61aa3120e7305ee219e0efadbc07dd490a5e0ae7d7a1c8",
+      "size": 37501492
+    },
+    "Demarcation.pck": {
+      "sha256": "af30f469d3b240d7e89de7f33b51158e8dd1ad2a4e99c47b48a2514652784543",
+      "size": 856083536
+    }
+  },
+  "notes": "The Late Boat in Uvala, a bag you can open, one name for every caliber, more spare magazines, and grass and trees on the far hills.\n\n- The Late Boat: on Wednesday and Saturday nights a small boat ties up at the end of Grain Walk with four cases of brandy and two men who each want theirs.\n- Click your bag and it opens. Drag things in and out.\n- Every caliber has one name, and 7.62x54R is new.\n- Fixed: your hands kept moving after you filled a magazine.\n- Hands up looks the way real people do it, for men and women.\n- No more voices.\n- Prompts stay at the bottom of the screen, and every button is square.\n- You can't walk off a quay onto the sea floor anymore."
+}
