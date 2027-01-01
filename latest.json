@@ -1,0 +1,15 @@
+{
+  "at": "build-1161",
+  "build": 1161,
+  "files": {
+    "Demarcation.exe": {
+      "sha256": "a1ec8a88ae9acee94a61aa3120e7305ee219e0efadbc07dd490a5e0ae7d7a1c8",
+      "size": 37501492
+    },
+    "Demarcation.pck": {
+      "sha256": "84d12e41c8a896df85b2b303e8deb9da98b5d9b6d53c61255921ff8e52eae4a6",
+      "size": 854642520
+    }
+  },
+  "notes": "New light by the hour, sharper edges without jagged lines, soft shadows under everybody, and the shooting range out in a field where friends can come along. Joining a friend's game works again: everybody needs this build."
+}
