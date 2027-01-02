@@ -1,0 +1,10 @@
+{
+  "build": 1230,
+  "files": {
+    "Demarcation.pck": {
+      "sha256": "6d0bc9e175866970dc5eedbb7132e8e4f3906b2f7b19c5ff649a957e945a3343",
+      "size": 861528552
+    }
+  },
+  "notes": "Ladders, getting out of the way of a punch, and a progress bar while a world opens.\n\n- You can climb ladders. Space gets you on, W and S climb, Shift climbs faster and slides you down. The first nine are up in Brezna and Topolnik, and the roofs make good places to look around and shoot from.\n- With your fists or a weapon up, Space slips your head out of the way of a punch. Space with a direction takes a step left, right or back.\n- There's a progress bar while a world opens, and it's a few seconds quicker.\n- Getting in and out of a car is new, with a door that opens out of your way. Drivers hold the wheel. Buses, trams and railcars have been done as well.\n- People duck at a shot, cower, get up off the ground without floating, and have a pile of new everyday movements.\n- Everybody needs this build to play together."
+}
